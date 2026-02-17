@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Dream Analysis System Wiki</h1>
+<!--StartFragment--><html><head></head><body><h1>Dream Analysis System </h1>
 <p>Welcome to the <strong>Dream Analysis System</strong> — a production-ready Python tool for analyzing, clustering, and interpreting dreams using machine learning and natural language processing.</p>
 <hr>
 <h2>🌙 Overview</h2>
